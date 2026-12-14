@@ -6,9 +6,8 @@ to inspect data quality, user demographics, historical purchase volume, and conv
 
 #Project Structure
 
-EDA python.ipynb Jupyter notebook (Python 3.13.9) containing data inspection, type conversion, missing-value filtering, demographic segmentation, visualizations, and conversion calculation
-ecommerce_user_behavior_8000.cs
-Synthetic e-commerce user behavior dataset 8,000 raw rows, 14 columns
+EDA python.ipynb Jupyter notebook
+8,000 raw rows, 14 columns
 
 ## Dataset & Schema
 
